@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
   },
+  images: {
+   domains: ["files.stripe.com"],
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
