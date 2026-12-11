@@ -2,7 +2,6 @@ import { Suspense } from 'react'
 import { connection } from 'next/server'
 import { stripe } from '@/lib/stripe'
 import { ProductDetails } from '../../components/ProductDetails'
-import { Stripe } from 'stripe'
 
 
 export default async function ProductPage({ params }: { params: Promise<{ id: string }> }) {
